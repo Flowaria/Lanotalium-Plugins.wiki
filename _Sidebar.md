@@ -1,6 +1,6 @@
 **Built-in API Plugins**
-## [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Default-API-Plugin)
-* ## List of Supported Plugins:
+### [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Default-API-Plugin)
+* ### List of Supported Plugins:
 * Note Degree Offset
 * XY Motion
 * Better Catch Rail
@@ -10,10 +10,12 @@
 * Angleline Guide
 * UiTweak
 
-# Autorun API Supported Plugins
-## [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Extension)
-* ## List of Supported Plugins:
+**Autorun API Supported Plugins**
+### [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Extension)
+* ### List of Supported Plugins:
 * 
 
 **BepInEx API Patchers**
-## [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Patcher)
+### [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Patcher)
+* ### List of Supported Patchers:
+* 
