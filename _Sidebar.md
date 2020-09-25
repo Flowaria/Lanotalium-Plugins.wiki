@@ -1,8 +1,8 @@
-Built-in API Plugins
+**Built-in API Plugins**
 * How to Install
 
-Autorun API Plugins
+**Autorun API Plugins**
 * How to Install
 
-BepInEx API Patchers
+**BepInEx API Patchers**
 * How to Install
