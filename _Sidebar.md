@@ -9,6 +9,9 @@
 * DELETE FixAll (Autorun)
 * Angleline Guide
 * UiTweak
+* Line Colors
+* Beatline Metronome
+* 4:3 Ratio Warning
 
 **Autorun API Supported Plugins**
 ### [How to Install](https://github.com/Flowaria/Lanotalium-Plugins/wiki/How-to-Install-Extension)
